@@ -4194,7 +4194,7 @@ body.file-explorer-icons .nav-file-title.is-active::before {
    =========================================== */
 
 body.reduced-horizontal-tabs-width .workspace-tab-header[data-type="markdown"],
-.workspace-tab-header[data-type="canvas"] {
+body.reduced-horizontal-tabs-width .workspace-tab-header[data-type="canvas"] {
     width: 28px !important;
     max-width: 28px !important;
 }
