@@ -86,7 +86,7 @@ Tested and styled for popular plugins:
 
 ### Manual Installation
 
-1. Download `theme.css` and `manifest.json` from [releases](https://github.com/davidszp/obsidian-rationale/releases)
+1. Download `theme.css` and `manifest.json` from [releases](https://github.com/davszp/obsidian-rationale/releases)
 2. Create folder: `.obsidian/themes/Rationale/`
 3. Place both files in that folder
 4. Activate in **Settings → Appearance → Themes**
@@ -120,7 +120,7 @@ Rationale supports extended task statuses with clean, monochrome outline icons:
 
 ## Contributing
 
-Found a bug or have an idea? [Open an issue](https://github.com/davidszp/obsidian-rationale/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/davszp/obsidian-rationale/issues).
 
 ## License
 
